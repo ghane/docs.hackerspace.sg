@@ -116,7 +116,7 @@ The rate for private events is $100/hr as of 28-11-2009, and subject to approval
 
 ### 7.2 Scheduling an event {#event-scheduling}
 
-Event bookings must follow the current events policy and booking procedure, which includes the above rules but has further procedural details and specifics on the type of events that may be hosted.
+Event bookings must follow the current [events policy and booking procedure](https://docs.hackerspace.sg/handbook/hosting-events), which includes the above rules but has further procedural details and specifics on the type of events that may be hosted.
 
 ### 7.3 Preparing for an event {#event-prep}
 
